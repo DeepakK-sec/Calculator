@@ -24,3 +24,12 @@ int main() {
     printf("Hello, %s! Welcome to C programming!\n", name);
     return 0;
 }
+
+
+
+
+
+
+
+
+
